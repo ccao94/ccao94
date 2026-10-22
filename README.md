@@ -21,7 +21,7 @@
 - Engineering student in Software Engineering at **EFREI Paris**, starting my M2 in November 2026, after a scientific path (DUT Mesures Physiques, then a preparatory class).
 - Five-month internship at **Thales AVS** (Training & Simulation): I designed and built a CMDB-style business tool with C#, ASP.NET Core, Angular and PostgreSQL.
 - Projects in Python, Java / Spring Boot, AI (RAG) and DevOps, with automated tests.
-- Currently building **FlightTracker** to level up on Java and Spring Boot.
+- Latest project: **FlightTracker**, a Spring Boot API deployed on Render.
 - Outside of code: computer hardware, astronomy, tennis and fitness.
 
 <h2>Tech stack</h2>
@@ -39,10 +39,10 @@
     <td width="50%" valign="top">
       <h4>DevOps & Tools</h4>
       <img src="https://skillicons.dev/icons?i=docker,kubernetes,ansible,githubactions,gitlab,linux,git,maven&perline=8&theme=dark" alt="DevOps and tools"/>
-      <h4>AI & Data</h4>
-      <p>RAG · Mistral · embeddings · ChromaDB · Tesseract OCR · Presidio · NumPy · scikit-learn</p>
+      <h4>Data & AI</h4>
+      <p>SQL views and window functions · data quality · KPIs · Power BI (basics) · RAG · Mistral · embeddings · ChromaDB · Tesseract OCR · Presidio · scikit-learn</p>
       <h4>Testing & Methods</h4>
-      <p>PyTest · JUnit 5 · Mockito · Jest · unit and integration tests · OOP (SOLID) · UML · Agile / Scrum</p>
+      <p>PyTest · JUnit 5 · Mockito · Testcontainers · Jest · unit and integration tests · OOP (SOLID, design patterns) · UML · Agile / Scrum</p>
     </td>
   </tr>
 </table>
@@ -52,14 +52,25 @@
 <table width="100%">
   <tr>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/ccao94/monitoring">Price monitoring & alerts</a></h3>
-      <p>Multi-site price scraper based on structured page data (JSON-LD, microdata), with Telegram alerts when a price crosses a threshold and anti-bot page detection.</p>
-      <p><code>Python</code> <code>FastAPI</code> <code>PostgreSQL</code> <code>Docker</code> <code>Kubernetes</code> <code>GitHub Actions</code> <code>PyTest</code></p>
+      <h3><a href="https://github.com/ccao94/flighttracker">FlightTracker</a></h3>
+      <p>Spring Boot REST API that tracks real aircraft by ICAO24 code, with live positions from the OpenSky Network API (OAuth2), scheduled collection, position history and flight statistics.</p>
+      <p><code>Java</code> <code>Spring Boot</code> <code>PostgreSQL</code> <code>Flyway</code> <code>Testcontainers</code> <code>Docker</code> <code>GitHub Actions</code></p>
       <ul>
-        <li>REST API and online dashboard, ~50 tests against a real database</li>
-        <li>CI/CD (lint, tests, Docker build), scheduled runs with a Kubernetes CronJob</li>
+        <li>Unit and integration tests against a real PostgreSQL (Testcontainers)</li>
+        <li>GitHub Actions CI, Docker image deployed on Render, database on Neon. <a href="https://flighttracker-ppkc.onrender.com">Live API</a> (free hosting, first load up to 3 minutes)</li>
       </ul>
     </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/ccao94/monitoring">Price monitoring & alerts</a></h3>
+      <p>Multi-site price scraper based on structured page data (JSON-LD, microdata), with Telegram alerts when a price crosses a threshold and anti-bot page detection.</p>
+      <p><code>Python</code> <code>SQL</code> <code>PostgreSQL</code> <code>Power BI</code> <code>FastAPI</code> <code>Docker</code> <code>GitHub Actions</code> <code>PyTest</code></p>
+      <ul>
+        <li>Every collection run logged, SQL views for data quality (success rate per site, freshness, completeness), documented KPIs, Power BI dashboard</li>
+        <li>FastAPI API and <a href="https://price-monitor-gj4e.onrender.com/">online dashboard</a>, 61 tests on a real database, GitHub Actions CI, hourly scheduled collection</li>
+      </ul>
+    </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/ccao94/smartsoon">SmartSoon</a></h3>
       <p>RAG that analyzes medical documents (PDF, images) and produces structured reports with source citations, in partnership with SOON Expertise.</p>
@@ -69,20 +80,9 @@
         <li>OCR, anonymization (GDPR / HDS context), multilingual embeddings</li>
       </ul>
     </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/ccao94/flighttracker">FlightTracker</a></h3>
-      <p>Spring Boot REST API that tracks real aircraft by ICAO24 code, using ADS-B data from OpenSky Network. Ongoing.</p>
-      <p><code>Java</code> <code>Spring Boot</code> <code>Spring Data JPA</code> <code>PostgreSQL</code> <code>JUnit 5</code> <code>Mockito</code></p>
-      <ul>
-        <li>Layered architecture, JPA persistence, containerized PostgreSQL</li>
-        <li>Unit and web layer tests (JUnit 5, Mockito, MockMvc)</li>
-      </ul>
-    </td>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/ccao94/portfolio">Portfolio</a></h3>
-      <p>My personal website, bilingual French / English.</p>
+      <p>My personal website, bilingual French / English. <a href="https://cao-cuong-cao.vercel.app/">cao-cuong-cao.vercel.app</a></p>
       <p><code>React</code> <code>Vite</code> <code>Tailwind CSS</code> <code>Framer Motion</code></p>
       <ul>
         <li>All content in one data file, no i18n library</li>
@@ -121,14 +121,3 @@
 - **EFREI Paris Panthéon-Assas**, engineering degree, Software Engineering major (2024 to 2027), including a 4-month exchange at Concordia University, Montreal
 - **CPGE ATS**, industrial engineering, Lycée Robert Doisneau (2023 to 2024)
 - **DUT Mesures Physiques**, IUT d'Orsay, Université Paris-Saclay (2020 to 2023)
-
-<h2>GitHub activity</h2>
-
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=ccao94&bg_color=0e100e&color=a9c49a&line=4a6741&point=f3efe6&area=true&area_color=2f4a37&title_color=f3efe6&hide_border=true&radius=12&custom_title=Contribution%20activity" alt="Contribution activity" width="100%"/>
-  <br/><br/>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ccao94/ccao94/output/github-snake-dark.svg"/>
-    <img src="https://raw.githubusercontent.com/ccao94/ccao94/output/github-snake.svg" alt="Contribution snake" width="100%"/>
-  </picture>
-</div>
