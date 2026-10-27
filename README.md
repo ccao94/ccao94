@@ -42,7 +42,7 @@
       <h4>Data & AI</h4>
       <p>SQL views and window functions · data quality · KPIs · Power BI (basics) · RAG · Mistral · embeddings · ChromaDB · Tesseract OCR · Presidio · scikit-learn</p>
       <h4>Testing & Methods</h4>
-      <p>PyTest · JUnit 5 · Mockito · Testcontainers · Jest · unit and integration tests · OOP (SOLID, design patterns) · UML · Agile / Scrum</p>
+      <p>PyTest · Playwright · JUnit 5 · Mockito · Testcontainers · Jest · unit and integration tests · OOP (SOLID, design patterns) · UML · Agile / Scrum</p>
     </td>
   </tr>
 </table>
@@ -66,7 +66,7 @@
       <p><code>Python</code> <code>SQL</code> <code>PostgreSQL</code> <code>Power BI</code> <code>FastAPI</code> <code>Docker</code> <code>GitHub Actions</code> <code>PyTest</code></p>
       <ul>
         <li>Every collection run logged, SQL views for data quality (success rate per site, freshness, completeness), documented KPIs, Power BI dashboard</li>
-        <li>FastAPI API and <a href="https://price-monitor-gj4e.onrender.com/">online dashboard</a>, 61 tests on a real database, GitHub Actions CI, hourly scheduled collection</li>
+        <li>FastAPI API and <a href="https://price-monitor-gj4e.onrender.com/">online dashboard</a>, 67 tests (PyTest, Playwright) on a real database, GitHub Actions CI, hourly scheduled collection</li>
       </ul>
     </td>
   </tr>
