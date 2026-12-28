@@ -7,7 +7,7 @@
 
 <div align="center">
   <h3>Software Engineering student at EFREI Paris</h3>
-  <p><i>Looking for a 12-month apprenticeship from November 2026, full time from March 2027.</i></p>
+  <p><i>Apprentice Process Owner at Thales AVS, December 2026 to August 2027.</i></p>
 
   <p>
     <a href="https://cao-cuong-cao.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-2f4a37?style=for-the-badge&logo=vercel&logoColor=f3efe6" alt="Portfolio"/></a>
@@ -18,10 +18,11 @@
 
 <h2>About me</h2>
 
-- Engineering student in Software Engineering at **EFREI Paris**, starting my M2 in November 2026, after a scientific path (DUT Mesures Physiques, then a preparatory class).
-- Five-month internship at **Thales AVS** (Training & Simulation): I designed and built a CMDB-style business tool with C#, ASP.NET Core, Angular and PostgreSQL.
+- M2 student in Software Engineering at **EFREI Paris** (2026 to 2027), after a scientific path (DUT Mesures Physiques, then a preparatory class).
+- Apprentice **Process Owner at Thales AVS** since December 2026, in the IT Performance team: requirements gathering, data collection and quality, KPIs and Power BI reporting.
+- Before that, a five-month internship at **Thales AVS** (Training & Simulation): I designed and built a CMDB-style business tool with C#, ASP.NET Core, Angular and PostgreSQL.
 - Projects in Python, Java / Spring Boot, AI (RAG) and DevOps, with automated tests.
-- Latest project: **FlightTracker**, a Spring Boot API deployed on Render.
+- Currently: a Power BI report on the data quality views of my price monitor.
 - Outside of code: computer hardware, astronomy, tennis and fitness.
 
 <h2>Tech stack</h2>
@@ -63,10 +64,10 @@
     <td width="50%" valign="top">
       <h3><a href="https://github.com/ccao94/monitoring">Price monitoring & alerts</a></h3>
       <p>Multi-site price scraper based on structured page data (JSON-LD, microdata), with Telegram alerts when a price crosses a threshold and anti-bot page detection.</p>
-      <p><code>Python</code> <code>SQL</code> <code>PostgreSQL</code> <code>Power BI</code> <code>FastAPI</code> <code>Docker</code> <code>GitHub Actions</code> <code>PyTest</code></p>
+      <p><code>Python</code> <code>SQL</code> <code>PostgreSQL</code> <code>FastAPI</code> <code>Docker</code> <code>GitHub Actions</code> <code>PyTest</code></p>
       <ul>
-        <li>Every collection run logged, SQL views for data quality (success rate per site, freshness, completeness), documented KPIs, Power BI dashboard</li>
-        <li>FastAPI API and <a href="https://price-monitor-gj4e.onrender.com/">online dashboard</a>, 67 tests (PyTest, Playwright) on a real database, GitHub Actions CI, hourly scheduled collection</li>
+        <li>Every collection run logged, SQL views for data quality (success rate per site, freshness, completeness), documented KPIs, Power BI report in progress</li>
+        <li>FastAPI API and <a href="https://price-monitor-gj4e.onrender.com/">online dashboard</a>, 67 tests (PyTest, Playwright) on a real database, GitHub Actions CI, hourly collection from a scheduled task</li>
       </ul>
     </td>
   </tr>
@@ -97,6 +98,15 @@
 <table width="100%">
   <tr>
     <td width="50%" valign="top">
+      <h4>Thales AVS, IT Performance</h4>
+      <p><i>Process Owner apprentice · Dec 2026 to Aug 2027, Mérignac</i></p>
+      <ul>
+        <li>Requirements gathering with business teams</li>
+        <li>Data collection and data quality, KPIs</li>
+        <li>Power BI reporting</li>
+      </ul>
+    </td>
+    <td width="50%" valign="top">
       <h4>Thales AVS, Training & Simulation</h4>
       <p><i>Functional engineer and developer intern · Jan to Mar 2026, Aug to Sep 2026</i></p>
       <ul>
@@ -105,6 +115,8 @@
         <li>C#, ASP.NET Core, Angular, PostgreSQL</li>
       </ul>
     </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <h4>CINEA</h4>
       <p><i>Senior technician intern · Nov 2022 to Jan 2023</i></p>
@@ -118,6 +130,6 @@
 
 <h2>Education</h2>
 
-- **EFREI Paris Panthéon-Assas**, engineering degree, Software Engineering major (2024 to 2027), including a 4-month exchange at Concordia University, Montreal
+- **EFREI Paris Panthéon-Assas**, engineering degree, Software Engineering major (2024 to 2027), M2 as an apprentice, including a 4-month exchange at Concordia University, Montreal
 - **CPGE ATS**, industrial engineering, Lycée Robert Doisneau (2023 to 2024)
 - **DUT Mesures Physiques**, IUT d'Orsay, Université Paris-Saclay (2020 to 2023)

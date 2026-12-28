@@ -35,15 +35,15 @@ FOREST = "#4a6741"
 
 INFO = [
     ("Role", "Software Engineering student"),
-    ("School", "EFREI Paris, M2 from Nov. 2026"),
-    ("Looking for", "12-month apprenticeship"),
-    ("Based in", "Paris area, France"),
+    ("School", "EFREI Paris, M2 2026/2027"),
+    ("Apprentice", "Thales AVS, Process Owner"),
+    ("Based in", "Paris and Bordeaux, France"),
 ]
 
 STACK = [
     ("Backend", "Java, Spring Boot, C#, FastAPI"),
     ("Frontend", "Angular, React, TypeScript"),
-    ("Data", "PostgreSQL, Spring Data JPA"),
+    ("Data", "PostgreSQL, SQL, Power BI"),
     ("DevOps", "Docker, Kubernetes, GitHub Actions"),
     ("AI", "RAG, Mistral, ChromaDB, Presidio"),
 ]
@@ -51,14 +51,14 @@ STACK = [
 HIGHLIGHTS = [
     "Built a CMDB-style tool at Thales AVS",
     "Led a team of 6 on SmartSoon (RAG)",
-    "~50 PyTest tests on a price monitor",
+    "67 automated tests on a price monitor",
     "French, English (C1), Vietnamese",
 ]
 
 # Extra commands shown under the ASCII name (not with a photo, the card is tall enough)
 COMMANDS = [
     ("ls projects/", ["monitoring  smartsoon  flighttracker  portfolio"]),
-    ("cat now.txt", ["Building FlightTracker (Java, Spring Boot)", "Open to an apprenticeship from Nov. 2026"]),
+    ("cat now.txt", ["Apprentice Process Owner at Thales AVS", "Learning Power BI and data quality"]),
 ]
 
 # From light to dense: on a dark card, dense characters look brighter
@@ -243,7 +243,14 @@ def info_card():
 def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("--photo", help="portrait photo to turn into ASCII art")
+    parser.add_argument("--info-only", action="store_true", help="only rebuild the info card (keeps the current terminal card)")
     args = parser.parse_args()
+
+    # Handy when only my info changes: the terminal card was made from a photo I don't want to redo
+    if args.info_only:
+        (ASSETS / "info-card.svg").write_text(info_card(), encoding="utf-8")
+        print("Info card written to", ASSETS)
+        return
 
     if args.photo:
         card = terminal_card(photo_ascii(args.photo), script="portrait.sh")
